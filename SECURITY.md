@@ -4,8 +4,8 @@ Stream Analyze Sweden AB handles reports of vulnerabilities in its products thro
 
 ## Products covered
 
-- Stream Analyze Engine
-- Stream Analyze Federation Services
+- SA Engine
+- SA Federation Services (SAFS)
 
 ## How to report
 
