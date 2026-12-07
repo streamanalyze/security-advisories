@@ -4,8 +4,8 @@ Stream Analyze Sweden AB handles reports of vulnerabilities in its products thro
 
 ## Products covered
 
-- Stream Analyze SA Engine
-- Stream Analyze Federation Services (SAFS)
+- Stream Analyze Engine
+- Stream Analyze Federation Services
 
 ## How to report
 
@@ -15,13 +15,18 @@ Please do not report a vulnerability in a public issue, pull request or discussi
 
 ## What a report must contain
 
-- The product and its version.
+- The affected product, selected in the report form, and its version.
 - A description of the vulnerability.
 - The steps to reproduce it.
 - What happens when it is reproduced, as far as you can tell.
 - Your contact information.
 
 If you can reasonably assess the impact, please include that as well.
+
+## Where you may test
+
+- Do not test on environments that belong to our customers or partners, or that we operate for them.
+- If you are a customer or partner, your agreement with us governs testing on your own environment.
 
 ## Testing in good faith
 
@@ -38,13 +43,12 @@ When you look for vulnerabilities in our products, act in good faith:
 
 - We acknowledge your report within 5 business days.
 - We send you a status update at least every 10 business days, and whenever the status changes materially.
-- Our Product Cybersecurity Coordinator is your contact and coordinates all communication with you. Our engineers assess the report and carry out the resulting work.
-- We close a report when the vulnerability is fixed, when it turns out not to apply to our products, or when another treatment decision (accept, mitigate, avoid or transfer) has been approved. You then get a final response from us.
+- We close a report when the vulnerability is fixed or when it turns out not to apply to our products. You then get a final response from us.
 
 ## Disclosure
 
-- We decide whether and when a vulnerability is disclosed publicly, and we coordinate the disclosure with you. Our target is 90 days after we acknowledged your report; the decision is made case by case by Stream Analyze Sweden AB.
-- Do not publish or otherwise disclose your finding before the disclosure date we have authorized in writing.
+- We decide if and when a vulnerability is disclosed publicly, and we coordinate the disclosure with you. Our target is 90 days after we acknowledged your report, but the decision is made case by case by Stream Analyze.
+- You may not publish or otherwise disclose your finding before disclosure is authorized in writing by Stream Analyze.
 - A CVE ID is requested or coordinated only once public disclosure has been authorized. We determine whether a CVE ID is appropriate and coordinate the request.
 
 ## Recognition
