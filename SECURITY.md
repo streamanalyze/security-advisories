@@ -15,11 +15,10 @@ Please do not report a vulnerability in a public issue, pull request or discussi
 
 ## What a report must contain
 
-- The affected product, selected in the report form, and its version.
+- The affected product, selected in the report form, and the version or versions you observed it in.
 - A description of the vulnerability.
 - The steps to reproduce it.
 - What happens when it is reproduced, as far as you can tell.
-- Your contact information.
 
 If you can reasonably assess the impact, please include that as well.
 
