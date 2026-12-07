@@ -19,6 +19,7 @@ Please do not report a vulnerability in a public issue, pull request or discussi
 - A description of the vulnerability.
 - The steps to reproduce it.
 - What happens when it is reproduced, as far as you can tell.
+- Your contact information.
 
 If you can reasonably assess the impact, please include that as well.
 
